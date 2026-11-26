@@ -1,0 +1,26 @@
+# Release allowlist: include source and documentation only.
+# Data, weights, logs, caches, local work files and unlisted experiments stay local.
+*
+!.gitignore
+!README.md
+!LICENSE
+!THIRD_PARTY_NOTICES.md
+!requirements.txt
+!train.py
+!configs/
+!configs/mosi.yaml
+!configs/mosei.yaml
+!configs/sims.yaml
+!core/
+!core/__init__.py
+!core/dataset.py
+!core/metric.py
+!core/scheduler.py
+!core/utils.py
+!models/
+!models/__init__.py
+!models/bert.py
+!models/kcal.py
+!models/hk_tsa.py
+!models/km_biaml.py
+!models/layers.py
